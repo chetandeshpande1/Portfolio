@@ -1,0 +1,522 @@
+/* ===================================
+   MINIMIZED RESPONSIVE CSS WITH BOOTSTRAP
+   =================================== */
+
+/* Base Styles */
+body {
+    margin: 0;
+    font-family: sans-serif;
+    font-size: 16px;
+    scroll-behavior: smooth;
+}
+
+body::-webkit-scrollbar { 
+    display: none; 
+}
+
+/* ===================================
+   NAVBAR STYLES
+   =================================== */
+.navbar {
+    background-color: rgba(0, 0, 0, 0.8) !important;
+    padding: 1rem 2rem;
+    transition: all 0.3s ease;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: white !important;
+}
+
+.navbar-nav .nav-link {
+    color: white !important;
+    font-size: 1rem;
+    margin: 0 0.5rem;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+    border-bottom: 2px solid transparent;
+}
+
+.navbar-nav .nav-link:hover {
+    color: lightgrey !important;
+    border-bottom: 2px solid white;
+}
+
+.navbar-toggler {
+    border-color: white;
+}
+
+/* ===================================
+   HEADER SECTION
+   =================================== */
+#body-header {
+    height: 65vh;
+    background-image: url(https://ninjasfiles.s3.amazonaws.com/asset_0000000000000020_1549743985_macbook_mouse.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+#body-header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.3);
+}
+
+#name-social-container {
+    position: relative;
+    z-index: 1;
+}
+
+#my-name {
+    font-size: 3rem;
+    color: white;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+/* Social Icons */
+.social-icons a i {
+    padding: 10px;
+    font-size: 1.2rem;
+    color: white;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+
+.social-icons a i:hover {
+    box-shadow: 0px 0px 10px 4px rgba(255, 255, 255, 0.5);
+    transform: scale(1.1);
+}
+
+/* ===================================
+   SECTION STYLES
+   =================================== */
+section {
+    padding: 60px 0;
+}
+
+section:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+section:nth-child(odd) {
+    background-color: white;
+}
+
+.section-heading {
+    font-size: 2.5rem;
+    font-weight: 400;
+    color: #2857a4;
+    margin-bottom: 2rem;
+}
+
+.section-heading span {
+    margin-right: 0.5rem;
+}
+
+/* ===================================
+   ABOUT SECTION
+   =================================== */
+#about {
+    position: relative;
+}
+
+#my-image {
+    position: relative;
+    margin-top: -120px;
+    z-index: 10;
+}
+
+#my-image img {
+    width: 200px;
+    height: 200px;
+    border: 5px solid white;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+}
+
+#about-para {
+    max-width: 800px;
+    margin: 0 auto;
+    color: #666;
+    line-height: 1.8;
+    font-size: 1.1rem;
+}
+
+.text-highlight {
+    color: #2857a4;
+    font-weight: 600;
+}
+
+/* ===================================
+   SKILLS SECTION
+   =================================== */
+.skill-progress {
+    height: 2.5rem;
+    background-color: #e9ecef;
+    border-radius: 1.5rem;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.skill-fill {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    border-radius: 1.5rem 0 0 1.5rem;
+    transition: width 1s ease;
+}
+
+.skill-name {
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    margin-left: 15px;
+}
+
+/* Skill Colors */
+.mb-blue { background-color: #2857a4; }
+.mb-orange { background-color: #ec4d1c; }
+.mb-teal { background-color: #0b8176; }
+.mb-light-purple { background-color: #93738c; }
+
+.m-blue { color: #2857a4; }
+
+/* ===================================
+   TIMELINE (Experience & Education)
+   =================================== */
+.timeline-container {
+    position: relative;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.timeline {
+    position: relative;
+}
+
+.timeline-divider {
+    position: absolute;
+    width: 2px;
+    background: linear-gradient(to bottom, #2857a4, #0096fa);
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1;
+}
+
+.timeline-traveller {
+    position: sticky;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: white;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+}
+
+.timeline-traveller i {
+    font-size: 1.5rem;
+    color: #2857a4;
+    transform: rotate(90deg);
+}
+
+.timeline-box {
+    position: relative;
+    width: calc(50% - 40px);
+    margin-bottom: 40px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.timeline-box:nth-child(odd) {
+    margin-left: 0;
+    text-align: right;
+}
+
+.timeline-box:nth-child(even) {
+    margin-left: calc(50% + 40px);
+    text-align: left;
+}
+
+.timeline-box::after {
+    content: '';
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    background-color: #2857a4;
+    border-radius: 50%;
+    top: 30px;
+    box-shadow: 0 0 10px rgba(40, 87, 164, 0.5);
+}
+
+.timeline-box:nth-child(odd)::after {
+    right: -47px;
+}
+
+.timeline-box:nth-child(even)::after {
+    left: -47px;
+}
+
+.timeline-logo {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 10px;
+}
+
+.timeline-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.experience-designation {
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.experience-company-name {
+    color: #eb822d;
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+}
+
+.experience-duration {
+    color: #999;
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+
+.experience-description {
+    color: #666;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* ===================================
+   PORTFOLIO SECTION
+   =================================== */
+.portfolio-image-container {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.portfolio-image-container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(116, 173, 200, 0.4);
+}
+
+.portfolio-image-container img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.portfolio-details {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(40, 87, 164, 0.9);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.portfolio-image-container:hover .portfolio-details {
+    opacity: 1;
+}
+
+.portfolio-details p {
+    font-size: 1rem;
+    margin: 0;
+}
+
+/* ===================================
+   CONTACT SECTION
+   =================================== */
+#contact {
+    background: linear-gradient(135deg, #2857a4 0%, #403066 100%);
+    color: white;
+}
+
+#contact .section-heading {
+    color: white;
+}
+
+#contact-form .form-control {
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid white;
+    border-radius: 0;
+    color: white;
+    padding: 10px 0;
+    font-size: 1rem;
+}
+
+#contact-form .form-control::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+#contact-form .form-control:focus {
+    background: transparent;
+    color: white;
+    box-shadow: none;
+    border-bottom-color: #74ADC8;
+}
+
+#contact-form .btn-primary {
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+    font-weight: 700;
+    letter-spacing: 1px;
+    padding: 12px 30px;
+    transition: all 0.3s ease;
+}
+
+#contact-form .btn-primary:hover {
+    background: white;
+    color: #2857a4;
+}
+
+#my-details-container h3 {
+    color: white;
+    font-weight: 600;
+    font-size: 1.3rem;
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+#my-details-container p {
+    color: rgba(255, 255, 255, 0.8);
+    line-height: 1.6;
+}
+
+.my-details-info-container {
+    margin-bottom: 15px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.my-details-info-container i {
+    margin-right: 10px;
+    color: white;
+}
+
+/* ===================================
+   RESPONSIVE DESIGN
+   =================================== */
+
+/* Tablets and below */
+@media (max-width: 768px) {
+    #my-name {
+        font-size: 2rem;
+    }
+    
+    .section-heading {
+        font-size: 2rem;
+    }
+    
+    #about-para {
+        font-size: 1rem;
+        padding: 0 15px;
+    }
+    
+    /* Timeline adjustments */
+    .timeline-divider {
+        left: 20px;
+    }
+    
+    .timeline-box {
+        width: calc(100% - 80px);
+        margin-left: 60px !important;
+        text-align: left !important;
+    }
+    
+    .timeline-box::after {
+        left: -47px !important;
+    }
+    
+    .timeline-traveller {
+        left: 30px;
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+    
+    .timeline-traveller i {
+        transform: rotate(90deg);
+    }
+}
+
+/* Mobile devices */
+@media (max-width: 576px) {
+    #body-header {
+        height: 50vh;
+    }
+    
+    #my-name {
+        font-size: 1.5rem;
+    }
+    
+    .navbar {
+        padding: 0.5rem 1rem;
+    }
+    
+    #my-image {
+        margin-top: -80px;
+    }
+    
+    #my-image img {
+        width: 150px;
+        height: 150px;
+    }
+    
+    .section-heading {
+        font-size: 1.5rem;
+    }
+    
+    .skill-progress {
+        height: 2rem;
+    }
+    
+    .skill-name {
+        font-size: 0.85rem;
+    }
+    
+    .experience-designation {
+        font-size: 1.1rem;
+    }
+    
+    .experience-company-name {
+        font-size: 1rem;
+    }
+}
+
+/* Extra utilities */
+.m0 { margin: 0; }
+.mb50px { margin-bottom: 50px; }
+.mb75px { margin-bottom: 75px; }
