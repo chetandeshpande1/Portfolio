@@ -60,6 +60,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 	const SERVICE_ID = "service_711k0oj";
 	const TEMPLATE_ID = "template_bnapzt7";
+	const NOTIFICATION_TEMPLATE_ID = "template_pp8z5j9";
 	const PUBLIC_KEY = "aLtGvu4RETrMbw-mp";
 
 	const contactForm = document.getElementById('contactForm');
@@ -151,7 +152,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
 			setSubmittingState(true);
 
-			emailjs.send(SERVICE_ID, TEMPLATE_ID, templateParams)
+			emailjs.send(SERVICE_ID, NOTIFICATION_TEMPLATE_ID, templateParams)
+				.then(() => emailjs.send(SERVICE_ID, TEMPLATE_ID, templateParams))
 				.then(() => {
 					showAlert('success', '✅ Thank you!', 'Your message has been sent successfully. I\'ll get back to you soon.');
 					clearForm();
